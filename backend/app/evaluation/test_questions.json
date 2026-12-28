@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What is the minimum fixed deposit amount?",
+    "expected_source": "sample_1.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "What interest rate applies to senior citizen fixed deposits?",
+    "expected_source": "sample_1.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "What are the premature withdrawal conditions for an FD?",
+    "expected_source": "sample_1.pdf",
+    "type": "conditional"
+  },
+  {
+    "question": "How is FD interest compounded?",
+    "expected_source": "sample_1.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "What happens when a UPI payment fails after the account is debited?",
+    "expected_source": "sample_2.pdf",
+    "type": "paraphrased"
+  },
+  {
+    "question": "How long does UPI auto-reversal take?",
+    "expected_source": "sample_2.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "What is the UPI daily transaction limit?",
+    "expected_source": "sample_2.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "What is the UPI limit immediately after resetting a PIN?",
+    "expected_source": "sample_2.pdf",
+    "type": "conditional"
+  },
+  {
+    "question": "What are the joining and annual fees for the FinBase Neo credit card?",
+    "expected_source": "sample_3.pdf",
+    "type": "comparison"
+  },
+  {
+    "question": "What cashback does the Neo credit card offer?",
+    "expected_source": "sample_3.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "Which transactions are excluded from credit card rewards?",
+    "expected_source": "sample_3.pdf",
+    "type": "conditional"
+  },
+  {
+    "question": "What are the credit card eligibility conditions?",
+    "expected_source": "sample_3.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "Is the FinBase savings account zero balance?",
+    "expected_source": "sample_4.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "What interest rate is paid on savings balances?",
+    "expected_source": "sample_4.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "What are the ATM withdrawal charges?",
+    "expected_source": "sample_4.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "What are the personal loan processing charges?",
+    "expected_source": "sample_5.pdf",
+    "type": "numerical"
+  },
+  {
+    "question": "What is the foreclosure charge before 24 months?",
+    "expected_source": "sample_5.pdf",
+    "type": "conditional"
+  },
+  {
+    "question": "What CIBIL score slabs are used for personal loan eligibility?",
+    "expected_source": "sample_5.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "Which documents are accepted for KYC?",
+    "expected_source": "sample_6.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "What are the requirements for Video KYC?",
+    "expected_source": "sample_6.pdf",
+    "type": "multi-condition"
+  },
+  {
+    "question": "How can a customer report suspected fraud?",
+    "expected_source": "sample_6.pdf",
+    "type": "direct"
+  },
+  {
+    "question": "Does FinBase provide a 30-year home loan?",
+    "expected_source": "unanswerable",
+    "type": "abstention"
+  }
+]

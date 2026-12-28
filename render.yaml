@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: finbase-rag-api
+    runtime: docker
+    rootDir: backend
+    plan: starter
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: VECTOR_DB_PATH
+        value: /var/data/vector_store
+    disk:
+      name: finbase-vector-data
+      mountPath: /var/data
+      sizeGB: 2

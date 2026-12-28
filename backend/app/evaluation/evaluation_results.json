@@ -1,0 +1,427 @@
+{
+  "evaluated_answerable_questions": 21,
+  "precision_at_4": 0.9524,
+  "hit_rate_at_4": 0.9524,
+  "mrr": 0.9524,
+  "cases": [
+    {
+      "question": "What is the minimum fixed deposit amount?",
+      "expected": "sample_1.pdf",
+      "retrieved": [
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.7646,
+        0.8893,
+        0.6727,
+        0.6648
+      ]
+    },
+    {
+      "question": "What interest rate applies to senior citizen fixed deposits?",
+      "expected": "sample_1.pdf",
+      "retrieved": [
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9757,
+        0.9533,
+        0.9384,
+        0.9377
+      ]
+    },
+    {
+      "question": "What are the premature withdrawal conditions for an FD?",
+      "expected": "sample_1.pdf",
+      "retrieved": [
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9836,
+        0.6957,
+        0.6569,
+        0.6511
+      ]
+    },
+    {
+      "question": "How is FD interest compounded?",
+      "expected": "sample_1.pdf",
+      "retrieved": [
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9757,
+        0.9757,
+        0.9307,
+        0.9048
+      ]
+    },
+    {
+      "question": "What happens when a UPI payment fails after the account is debited?",
+      "expected": "sample_2.pdf",
+      "retrieved": [
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.8893,
+        0.8716,
+        0.8644,
+        0.8584
+      ]
+    },
+    {
+      "question": "How long does UPI auto-reversal take?",
+      "expected": "sample_2.pdf",
+      "retrieved": [
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9266,
+        0.9099,
+        0.9005,
+        0.8688
+      ]
+    },
+    {
+      "question": "What is the UPI daily transaction limit?",
+      "expected": "sample_2.pdf",
+      "retrieved": [
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.924,
+        0.9187,
+        0.9085,
+        0.9027
+      ]
+    },
+    {
+      "question": "What is the UPI limit immediately after resetting a PIN?",
+      "expected": "sample_2.pdf",
+      "retrieved": [
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9384,
+        0.9377,
+        0.9316,
+        0.924
+      ]
+    },
+    {
+      "question": "What are the joining and annual fees for the FinBase Neo credit card?",
+      "expected": "sample_3.pdf",
+      "retrieved": [
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9606,
+        0.9384,
+        0.933,
+        0.924
+      ]
+    },
+    {
+      "question": "What cashback does the Neo credit card offer?",
+      "expected": "sample_3.pdf",
+      "retrieved": [
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9836,
+        0.9526,
+        0.9449,
+        0.8987
+      ]
+    },
+    {
+      "question": "Which transactions are excluded from credit card rewards?",
+      "expected": "sample_3.pdf",
+      "retrieved": [
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9601,
+        0.8735,
+        0.8697,
+        0.8462
+      ]
+    },
+    {
+      "question": "What are the credit card eligibility conditions?",
+      "expected": "sample_3.pdf",
+      "retrieved": [
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.8584,
+        0.7775,
+        0.649,
+        0.6401
+      ]
+    },
+    {
+      "question": "Is the FinBase savings account zero balance?",
+      "expected": "sample_4.pdf",
+      "retrieved": [
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9524,
+        0.9463,
+        0.9463,
+        0.9316
+      ]
+    },
+    {
+      "question": "What interest rate is paid on savings balances?",
+      "expected": "sample_4.pdf",
+      "retrieved": [
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9533,
+        0.9526,
+        0.9454,
+        0.9396
+      ]
+    },
+    {
+      "question": "What are the ATM withdrawal charges?",
+      "expected": "sample_4.pdf",
+      "retrieved": [
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "precision_at_4": 0.0,
+      "hit_at_4": 0.0,
+      "reciprocal_rank": 0.0,
+      "relevance_scores": [
+        0.9143,
+        0.8893,
+        0.8333,
+        0.816
+      ]
+    },
+    {
+      "question": "What are the personal loan processing charges?",
+      "expected": "sample_5.pdf",
+      "retrieved": [
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9677,
+        0.9606,
+        0.9524,
+        0.9143
+      ]
+    },
+    {
+      "question": "What is the foreclosure charge before 24 months?",
+      "expected": "sample_5.pdf",
+      "retrieved": [
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9836,
+        0.9677,
+        0.9524,
+        0.9303
+      ]
+    },
+    {
+      "question": "What CIBIL score slabs are used for personal loan eligibility?",
+      "expected": "sample_5.pdf",
+      "retrieved": [
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9677,
+        0.9463,
+        0.9048,
+        0.8918
+      ]
+    },
+    {
+      "question": "Which documents are accepted for KYC?",
+      "expected": "sample_6.pdf",
+      "retrieved": [
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.9677,
+        0.9606,
+        0.9606,
+        0.9524
+      ]
+    },
+    {
+      "question": "What are the requirements for Video KYC?",
+      "expected": "sample_6.pdf",
+      "retrieved": [
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.8963,
+        0.8854,
+        0.8831,
+        0.876
+      ]
+    },
+    {
+      "question": "How can a customer report suspected fraud?",
+      "expected": "sample_6.pdf",
+      "retrieved": [
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf"
+      ],
+      "precision_at_4": 1.0,
+      "hit_at_4": 1.0,
+      "reciprocal_rank": 1.0,
+      "relevance_scores": [
+        0.8532,
+        0.8457,
+        0.8412,
+        0.7056
+      ]
+    },
+    {
+      "question": "Does FinBase provide a 30-year home loan?",
+      "expected": "unanswerable",
+      "retrieved": [
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "precision_at_4": 0.0,
+      "hit_at_4": 0.0,
+      "reciprocal_rank": 0.0,
+      "relevance_scores": [
+        0.8987,
+        0.8786,
+        0.8771,
+        0.8764
+      ]
+    }
+  ],
+  "note": "Retrieval metrics only. Answer correctness, groundedness, citation accuracy and hallucination require manual review."
+}

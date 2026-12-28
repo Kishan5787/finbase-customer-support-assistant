@@ -1,0 +1,15 @@
+flowchart TD
+  A[Six FinBase PDF datasets] --> B[PyMuPDF extraction]
+  B --> C[Conservative cleaning + page metadata]
+  C --> D[Section-aware chunking]
+  D --> E[Sentence Transformers embeddings]
+  E --> F[(Persistent ChromaDB)]
+  U[Customer question] --> Q[Query embedding]
+  Q --> F
+  F --> R[Top-K retrieval + relevance threshold]
+  R --> G[Grounded prompt]
+  G --> L[Gemini LLM]
+  L --> H[Answer + verified source metadata]
+  H --> API[FastAPI]
+  API --> UI[React customer support UI]
+  R --> EVAL[Retrieval evaluation]
