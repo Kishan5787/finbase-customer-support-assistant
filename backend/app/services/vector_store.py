@@ -71,7 +71,7 @@ class KnowledgeBase:
                 "No readable PDF content found in the data directory."
             )
 
-        batch_size = 64
+        batch_size = 8
 
         for start in range(0, len(chunks), batch_size):
             batch = chunks[start:start + batch_size]
